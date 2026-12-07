@@ -56,3 +56,12 @@ Use a fresh development copy or a disposable account store for destructive check
 - `main.py` renders the login, navigation, and account administration interface.
 - `users.py` provides the account store, authentication, window registry, authorization, and Excel operations.
 - `tests/test_users.py` exercises the account service and workbook flow.
+
+## Cross-platform Development
+
+- **MacBook:** macOS, Python 3.10.9.
+- **Windows:** Python 3.12.10.
+- **Central repository:** GitHub — `ba18406/Project01`.
+- **Development branch:** `development`.
+- Synchronisation was initiated from the MacBook on 7 December 2026.
+- **Windows synchronisation:** Pending verification.
