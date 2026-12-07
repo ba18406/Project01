@@ -3,3 +3,25 @@ __pycache__/
 .venv/
 venv/
 .DS_Store
+
+# Local account data, locks, and backups
+/data/
+users.json
+users.json.*
+*.bak
+*.backup
+*.tmp
+/.coverage
+/.pytest_cache/
+
+# Workbooks and credentials
+*.xlsx
+*.xlsm
+*.xls
+*.xlsb
+.env
+.env.*
+credentials*
+secrets*
+*.pem
+*.key
