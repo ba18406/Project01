@@ -64,4 +64,4 @@ Use a fresh development copy or a disposable account store for destructive check
 - **Central repository:** GitHub — `ba18406/Project01`.
 - **Development branch:** `development`.
 - Synchronisation was initiated from the MacBook on 7 December 2026.
-- **Windows synchronisation:** Pending verification.
+- **Windows synchronisation:** Successful on 8 December 2026. Windows received the MacBook documentation changes from GitHub via a fast-forward pull.
