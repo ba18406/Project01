@@ -1,4 +1,4 @@
-"""interface of Project01 Version 2.0 desktop."""
+"""Project01 Version 2.0 desktop interface."""
 
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
